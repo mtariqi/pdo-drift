@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : pdo-drift
+# File        : mods_calculator.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """
 Multi-Omic Drift Score (MODS) Calculator
 =========================================

@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : pdo-drift
+# File        : test_mods.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """
 Unit tests for the MODS Calculator and component distance calculators.
 Run with: pytest tests/test_mods.py -v
